@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="KasatotFireBase.AppShell"
+   xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+
+xmlns:local="clr-namespace:KasatotFireBase.Views"
+BackgroundColor="pink"
+Title="FinalApp">
+
+    <ShellContent
+    Title="Home Page"
+    ContentTemplate="{DataTemplate local:MainPage}"
+    Route="MainPage" />
+
+    <ShellContent
+    Title="Sign Up"
+    ContentTemplate="{DataTemplate local:SignUpView}"
+    Route="SignUpPage" />
+
+    <ShellContent
+    Title="Sign In"
+    ContentTemplate="{DataTemplate local:SignInView}"
+    Route="SignInPage" />
+
+    <Shell.TitleView>
+        <HorizontalStackLayout Spacing="5" Padding="5">
+            
+
+            <Button
+            BackgroundColor="Wheat"
+            Command="{Binding AdminLoginCommand}"
+            FontSize="24"
+            FontFamily="MaterialIcons"
+            TextColor="Black"
+            Text="&#xf02e;"
+            IsVisible="{Binding IsAdmin}" />
+
+            <Button
+            BackgroundColor="Wheat"
+            Command="{Binding AccountPageCommand}" 
+            FontSize="24"
+            FontFamily="MaterialIcons"
+            TextColor="Black"
+            Text="&#xe853;" />
+
+            <Button
+            BackgroundColor="Wheat"
+            Command="{Binding HomeCommand}"
+            FontSize="24"
+            FontFamily="MaterialIcons"
+            TextColor="Black"
+            Text="&#xe88a;" />
+        </HorizontalStackLayout>
+    </Shell.TitleView>
+</Shell>

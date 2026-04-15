@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "200744464179",
+    "project_id": "qrcodedb-19df3",
+    "storage_bucket": "qrcodedb-19df3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:200744464179:android:2d921469685a71a9ac5846",
+        "android_client_info": {
+          "package_name": "com.companyname.kasatotfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTSUKNiIQaqxV8AF6L3RNyx0H08WYdvMY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
